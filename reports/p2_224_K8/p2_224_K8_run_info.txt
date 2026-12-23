@@ -1,0 +1,6 @@
+job p2_224_K8
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DPHASE=2 -DNUM_THREADS=8 -DIMG_SIZE=224
+steps csim csynth
+runtime 822 s

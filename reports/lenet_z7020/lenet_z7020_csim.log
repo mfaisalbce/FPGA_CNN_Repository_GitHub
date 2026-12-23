@@ -1,0 +1,9 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../hls/lenet/lenet_tb.cpp in debug mode
+   Compiling ../../../../../hls/lenet/lenet.cpp in debug mode
+   Generating csim.exe
+LeNet-5 (C1_K=2 C1_M=1 C3_K=2 C3_M=1 FC_U=4 acc<20,12> shift 4): 10/10 correct
+The maximum depth reached by any of the 120 hls::stream() instances in the design is 6048
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

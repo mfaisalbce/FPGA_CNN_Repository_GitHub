@@ -1,0 +1,53 @@
+Summary of all HLS jobs (Vitis HLS 2020.2) and implementations (Vivado 2020.2)
+HLS: csynth latency min/max (cycles), interval, BRAM DSP FF LUT, est. clock, cosim (Verilog)
+
+lenet_acc18_10_s4 : lat min/max=22713/22713 cyc (0.114 ms / 0.114 ms) interval min/max=22714/22714 | BRAM=31 DSP=450 FF=51635 LUT=66210 | est clk=3.629 ns | cosim: not run | csim ?
+lenet_acc22_14_s0 : lat min/max=22717/22717 cyc (0.114 ms / 0.114 ms) interval min/max=22718/22718 | BRAM=47 DSP=450 FF=54014 LUT=67345 | est clk=3.645 ns | cosim: not run | csim ?
+lenet_acc24_16_s0 : lat min/max=22717/22717 cyc (0.114 ms / 0.114 ms) interval min/max=22718/22718 | BRAM=47 DSP=450 FF=55054 LUT=68199 | est clk=3.629 ns | cosim: not run | csim ?
+lenet_acc32_20_s0 : lat min/max=19955/19955 cyc (99.775 us / 99.775 us) interval min/max=19956/19956 | BRAM=51 DSP=450 FF=74798 LUT=87715 | est clk=3.635 ns | cosim: not run | csim ?
+lenet_z7020 : lat min/max=45948/45948 cyc (0.459 ms / 0.459 ms) interval min/max=45949/45949 | BRAM=29 DSP=114 FF=26611 LUT=41493 | est clk=7.779 ns | cosim: Pass lat=45948 interval=45949 | csim done
+lenet_zu7 : lat min/max=22713/22713 cyc (0.114 ms / 0.114 ms) interval min/max=22714/22714 | BRAM=39 DSP=450 FF=53109 LUT=66818 | est clk=3.629 ns | cosim: Pass lat=22754 interval=22755 | csim done
+mc56_K14 : lat min/max=622121/622121 cyc (3.111 ms / 3.111 ms) interval min/max=602186/602186 | BRAM=154 DSP=352 FF=85496 LUT=228541 | est clk=3.611 ns | cosim: not run | csim PASS
+mc56_K4 : lat min/max=937396/937396 cyc (4.687 ms / 4.687 ms) interval min/max=937330/937330 | BRAM=60 DSP=112 FF=41037 LUT=76295 | est clk=3.600 ns | cosim: not run | csim PASS
+mc56_K8 : lat min/max=547698/547698 cyc (2.738 ms / 2.738 ms) interval min/max=516171/516171 | BRAM=88 DSP=208 FF=58847 LUT=137265 | est clk=3.600 ns | cosim: Pass lat=541360 interval=NA | csim PASS
+p1_224 : lat min/max=251035/251035 cyc (1.255 ms / 1.255 ms) interval min/max=251036/251036 | BRAM=0 DSP=23 FF=23462 LUT=18143 | est clk=3.798 ns | cosim: not run | csim PASS
+p1_32 : lat min/max=5275/5275 cyc (26.375 us / 26.375 us) interval min/max=5276/5276 | BRAM=0 DSP=23 FF=23019 LUT=17777 | est clk=3.798 ns | cosim: not run | csim PASS
+p2_224_K8 : lat min/max=45812/45812 cyc (0.229 ms / 0.229 ms) interval min/max=26891/26891 | BRAM=488 DSP=250 FF=61595 LUT=57845 | est clk=3.642 ns | cosim: not run | csim PASS
+p2_32_K8 : lat min/max=1266/1266 cyc (6.330 us / 6.330 us) interval min/max=779/779 | BRAM=8 DSP=393 FF=66119 LUT=53095 | est clk=3.454 ns | cosim: not run | csim PASS
+p3_224_K8 : lat min/max=40602/72046 cyc (0.203 ms / 0.360 ms) interval min/max=26948/38824 | BRAM=176 DSP=87 FF=82493 LUT=41334 | est clk=3.615 ns | cosim: not run | csim PASS
+p3_32_K8 : lat min/max=1168/1820 cyc (5.840 us / 9.100 us) interval min/max=771/919 | BRAM=16 DSP=144 FF=68702 LUT=33819 | est clk=3.196 ns | cosim: not run | csim PASS
+p4_224_K16 : lat min/max=6652/13358 cyc (33.260 us / 66.790 us) interval min/max=6399/10140 | BRAM=256 DSP=152 FF=90936 LUT=77346 | est clk=3.644 ns | cosim: not run | csim PASS
+p4_224_K2 : lat min/max=52026/105674 cyc (0.260 ms / 0.528 ms) interval min/max=26856/80504 | BRAM=128 DSP=26 FF=23495 LUT=18816 | est clk=3.644 ns | cosim: not run | csim PASS
+p4_224_K4 : lat min/max=26098/52922 cyc (0.130 ms / 0.265 ms) interval min/max=13472/40296 | BRAM=144 DSP=44 FF=33142 LUT=26555 | est clk=3.644 ns | cosim: not run | csim PASS
+p4_224_K8 : lat min/max=13134/26546 cyc (65.670 us / 0.133 ms) interval min/max=6780/20192 | BRAM=176 DSP=80 FF=52419 LUT=43429 | est clk=3.644 ns | cosim: not run | csim PASS
+p4_32_K1 : lat min/max=2403/5059 cyc (12.015 us / 25.295 us) interval min/max=1364/4020 | BRAM=7 DSP=18 FF=4278 LUT=7002 | est clk=3.574 ns | cosim: not run | csim PASS
+p4_32_K2 : lat min/max=1235/2563 cyc (6.175 us / 12.815 us) interval min/max=708/2036 | BRAM=10 DSP=36 FF=8422 LUT=13369 | est clk=3.574 ns | cosim: not run | csim PASS
+p4_32_K4 : lat min/max=651/1315 cyc (3.255 us / 6.575 us) interval min/max=548/1044 | BRAM=20 DSP=72 FF=16699 LUT=25754 | est clk=3.574 ns | cosim: not run | csim PASS
+p4_32_K8 : lat min/max=547/691 cyc (2.735 us / 3.455 us) interval min/max=548/548 | BRAM=40 DSP=144 FF=33232 LUT=50446 | est clk=3.574 ns | cosim: not run | csim PASS
+p5_224_K16 : lat min/max=10400/10400 cyc (52.000 us / 52.000 us) interval min/max=7238/7238 | BRAM=96 DSP=152 FF=104790 LUT=52417 | est clk=3.598 ns | cosim: Pass lat=7670 interval=7238 | csim PASS
+p5_224_K2 : lat min/max=31568/31568 cyc (0.158 ms / 0.158 ms) interval min/max=25205/25205 | BRAM=12 DSP=26 FF=25049 LUT=13368 | est clk=3.598 ns | cosim: not run | csim PASS
+p5_224_K4 : lat min/max=19136/19136 cyc (95.680 us / 95.680 us) interval min/max=12661/12661 | BRAM=24 DSP=44 FF=36445 LUT=18991 | est clk=3.598 ns | cosim: not run | csim PASS
+p5_224_K8 : lat min/max=13088/13088 cyc (65.440 us / 65.440 us) interval min/max=6790/6790 | BRAM=48 DSP=80 FF=59231 LUT=30212 | est clk=3.598 ns | cosim: not run | csim PASS
+p5_32_K1 : lat min/max=1317/1317 cyc (6.585 us / 6.585 us) interval min/max=1073/1073 | BRAM=4 DSP=18 FF=3793 LUT=3322 | est clk=3.343 ns | cosim: not run | csim PASS
+p5_32_K2 : lat min/max=822/822 cyc (4.110 us / 4.110 us) interval min/max=561/561 | BRAM=8 DSP=36 FF=7488 LUT=6081 | est clk=3.343 ns | cosim: not run | csim PASS
+p5_32_K4 : lat min/max=598/598 cyc (2.990 us / 2.990 us) interval min/max=324/324 | BRAM=16 DSP=72 FF=14857 LUT=11384 | est clk=3.530 ns | cosim: not run | csim PASS
+p5_32_K4_z7020 : lat min/max=602/602 cyc (6.020 us / 6.020 us) interval min/max=325/325 | BRAM=16 DSP=36 FF=16719 LUT=12116 | est clk=6.872 ns | cosim: not run | csim PASS
+p5_32_K8 : lat min/max=534/534 cyc (2.670 us / 2.670 us) interval min/max=388/388 | BRAM=32 DSP=144 FF=29588 LUT=21856 | est clk=3.559 ns | cosim: Pass lat=448 interval=388 | csim PASS
+
+
+Vivado post-route (out of context): utilization, WNS, Fmax, total on-chip power
+lenet_z7020: LUT=16071 FF=9010 BRAM=15.5 DSP=114 | WNS=1.863 ns, period=10 ns, Fmax~122.9 MHz | power=0.476 W | routed
+lenet_zu7: LUT=24154 FF=16922 BRAM=10.5 DSP=450 | WNS=0.620 ns, period=5 ns, Fmax~228.3 MHz | power=1.906 W | routed
+mc56_K8: LUT=79529 FF=28053 BRAM=16 DSP=319 | WNS=0.421 ns, period=5 ns, Fmax~218.4 MHz | power=1.465 W | routed
+p5_224_K16: LUT=30008 FF=22409 BRAM=24 DSP=157 | WNS=0.538 ns, period=5 ns, Fmax~224.1 MHz | power=1.552 W | routed
+p5_32_K4_z7020: LUT=4546 FF=4112 BRAM=4 DSP=72 | WNS=1.569 ns, period=10 ns, Fmax~118.6 MHz | power=0.181 W | routed
+p5_32_K8: LUT=10360 FF=6404 BRAM=8 DSP=144 | WNS=0.737 ns, period=5 ns, Fmax~234.6 MHz | power=0.955 W | routed
+
+lenet_zed (ZedBoard IP, xc7z020, 10 ns): lat min/max=46984/61521 cyc (0.470 ms / 0.615 ms) | csim 100/100
+ZedBoard system (PS + lenet_zed, 100 MHz), post-route: LUT=17936 FF=11744 BRAM=52 DSP=114 | WNS=0.629 ns | power=2.127 W (vectorless, whole device)
+
+Baselines (no optimisation directives, xczu7ev, 5 ns; csynth):
+base_conv_32  : lat=5202 cyc (26.0 us), loop II=5 | BRAM=0 DSP=10 FF=3114 LUT=2161 | csim PASS (12288/12288 bit-exact)
+base_conv_224 : lat=250962 cyc (1.255 ms), loop II=5 | BRAM=0 DSP=10 FF=3031 LUT=2343 | csim PASS (602112/602112 bit-exact)
+base_lenet    : lat=2141935 cyc (10.71 ms) | BRAM=97 DSP=13 FF=10384 LUT=11575 | csim 100/100 correct, 100/100 identical to hls/lenet
+  per layer: conv1 62580, pool1 1192, conv2 1929611, pool2 416, C5 49800, FC1 90730, FC2 7572, argmax 19 cycles

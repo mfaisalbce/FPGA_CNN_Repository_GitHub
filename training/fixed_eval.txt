@@ -1,0 +1,1 @@
+fixed-point accuracy: 9915/10000 = 99.15%

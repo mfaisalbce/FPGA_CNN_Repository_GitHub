@@ -1,0 +1,188 @@
+
+
+================================================================
+== Vitis HLS Report for 'collect_streams'
+================================================================
+* Date:           Mon Dec 21 18:23:52 2026
+
+* Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
+* Project:        p5_224_K4
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynquplus
+* Target device:  xczu7ev-ffvc1156-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  2.950 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-------+-------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |    Interval   | Pipeline|
+    |   min   |   max   |    min    |    max    |  min  |  max  |   Type  |
+    +---------+---------+-----------+-----------+-------+-------+---------+
+    |    12546|    12546|  62.730 us|  62.730 us|  12546|  12546|     none|
+    +---------+---------+-----------+-----------+-------+-------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------------------------+---------+---------+----------+-----------+-----------+-------+----------+
+        |                                     |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip |          |
+        |              Loop Name              |   min   |   max   |  Latency |  achieved |   target  | Count | Pipelined|
+        +-------------------------------------+---------+---------+----------+-----------+-----------+-------+----------+
+        |- VITIS_LOOP_369_1_VITIS_LOOP_370_2  |    12544|    12544|         2|          1|          1|  12544|       yes|
+        +-------------------------------------+---------+---------+----------+-----------+-----------+-------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|     128|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       -|     115|    -|
+|Register         |        -|     -|      49|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|      49|     243|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |      624|  1728|  460800|  230400|   96|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |add_ln369_1_fu_183_p2             |         +|   0|  0|  21|          14|           1|
+    |add_ln369_fu_195_p2               |         +|   0|  0|  13|           6|           1|
+    |add_ln370_fu_223_p2               |         +|   0|  0|  15|           8|           1|
+    |add_ln374_fu_256_p2               |         +|   0|  0|  16|          14|          14|
+    |sub_ln374_fu_247_p2               |         -|   0|  0|  16|          14|          14|
+    |ap_block_pp0_stage0_11001         |       and|   0|  0|   2|           1|           1|
+    |icmp_ln369_fu_189_p2              |      icmp|   0|  0|  12|          14|          13|
+    |icmp_ln370_fu_201_p2              |      icmp|   0|  0|  11|           8|           7|
+    |ap_block_state1                   |        or|   0|  0|   2|           1|           1|
+    |ap_block_state3_pp0_stage0_iter1  |        or|   0|  0|   2|           1|           1|
+    |select_ln369_1_fu_215_p3          |    select|   0|  0|   6|           1|           6|
+    |select_ln369_fu_207_p3            |    select|   0|  0|   8|           1|           1|
+    |ap_enable_pp0                     |       xor|   0|  0|   2|           1|           2|
+    |ap_enable_reg_pp0_iter1           |       xor|   0|  0|   2|           2|           1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0| 128|          86|          64|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------+----+-----------+-----+-----------+
+    |            Name            | LUT| Input Size| Bits| Total Bits|
+    +----------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                   |  20|          4|    1|          4|
+    |ap_done                     |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1     |  14|          3|    1|          3|
+    |ap_phi_mux_r_phi_fu_165_p4  |   9|          2|    6|         12|
+    |c_reg_172                   |   9|          2|    8|         16|
+    |indvar_flatten_reg_150      |   9|          2|   14|         28|
+    |out_streams1_blk_n          |   9|          2|    1|          2|
+    |out_streams2_blk_n          |   9|          2|    1|          2|
+    |out_streams3_blk_n          |   9|          2|    1|          2|
+    |out_streams_blk_n           |   9|          2|    1|          2|
+    |r_reg_161                   |   9|          2|    6|         12|
+    +----------------------------+----+-----------+-----+-----------+
+    |Total                       | 115|         25|   41|         85|
+    +----------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+----+----+-----+-----------+
+    |           Name          | FF | LUT| Bits| Const Bits|
+    +-------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                |   3|   0|    3|          0|
+    |ap_done_reg              |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter0  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |   1|   0|    1|          0|
+    |c_reg_172                |   8|   0|    8|          0|
+    |icmp_ln369_reg_295       |   1|   0|    1|          0|
+    |indvar_flatten_reg_150   |  14|   0|   14|          0|
+    |r_reg_161                |   6|   0|    6|          0|
+    |select_ln369_1_reg_304   |   6|   0|    6|          0|
+    |select_ln369_reg_299     |   8|   0|    8|          0|
+    +-------------------------+----+----+-----+-----------+
+    |Total                    |  49|   0|   49|          0|
+    +-------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++----------------------+-----+-----+------------+-----------------+--------------+
+|       RTL Ports      | Dir | Bits|  Protocol  |  Source Object  |    C Type    |
++----------------------+-----+-----+------------+-----------------+--------------+
+|ap_clk                |   in|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|ap_rst                |   in|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|ap_start              |   in|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|ap_done               |  out|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|ap_continue           |   in|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|ap_idle               |  out|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|ap_ready              |  out|    1|  ap_ctrl_hs|  collect_streams|  return value|
+|output_0_address0     |  out|   14|   ap_memory|         output_0|         array|
+|output_0_ce0          |  out|    1|   ap_memory|         output_0|         array|
+|output_0_we0          |  out|    1|   ap_memory|         output_0|         array|
+|output_0_d0           |  out|   32|   ap_memory|         output_0|         array|
+|output_1_address0     |  out|   14|   ap_memory|         output_1|         array|
+|output_1_ce0          |  out|    1|   ap_memory|         output_1|         array|
+|output_1_we0          |  out|    1|   ap_memory|         output_1|         array|
+|output_1_d0           |  out|   32|   ap_memory|         output_1|         array|
+|output_2_address0     |  out|   14|   ap_memory|         output_2|         array|
+|output_2_ce0          |  out|    1|   ap_memory|         output_2|         array|
+|output_2_we0          |  out|    1|   ap_memory|         output_2|         array|
+|output_2_d0           |  out|   32|   ap_memory|         output_2|         array|
+|output_3_address0     |  out|   14|   ap_memory|         output_3|         array|
+|output_3_ce0          |  out|    1|   ap_memory|         output_3|         array|
+|output_3_we0          |  out|    1|   ap_memory|         output_3|         array|
+|output_3_d0           |  out|   32|   ap_memory|         output_3|         array|
+|out_streams_dout      |   in|   20|     ap_fifo|      out_streams|       pointer|
+|out_streams_empty_n   |   in|    1|     ap_fifo|      out_streams|       pointer|
+|out_streams_read      |  out|    1|     ap_fifo|      out_streams|       pointer|
+|out_streams1_dout     |   in|   20|     ap_fifo|     out_streams1|       pointer|
+|out_streams1_empty_n  |   in|    1|     ap_fifo|     out_streams1|       pointer|
+|out_streams1_read     |  out|    1|     ap_fifo|     out_streams1|       pointer|
+|out_streams2_dout     |   in|   20|     ap_fifo|     out_streams2|       pointer|
+|out_streams2_empty_n  |   in|    1|     ap_fifo|     out_streams2|       pointer|
+|out_streams2_read     |  out|    1|     ap_fifo|     out_streams2|       pointer|
+|out_streams3_dout     |   in|   20|     ap_fifo|     out_streams3|       pointer|
+|out_streams3_empty_n  |   in|    1|     ap_fifo|     out_streams3|       pointer|
+|out_streams3_read     |  out|    1|     ap_fifo|     out_streams3|       pointer|
++----------------------+-----+-----+------------+-----------------+--------------+
+

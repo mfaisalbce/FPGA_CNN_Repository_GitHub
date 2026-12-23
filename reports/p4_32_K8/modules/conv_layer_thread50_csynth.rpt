@@ -1,0 +1,200 @@
+
+
+================================================================
+== Vitis HLS Report for 'conv_layer_thread50'
+================================================================
+* Date:           Tue Dec 22 01:55:13 2026
+
+* Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
+* Project:        p4_32_K8
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynquplus
+* Target device:  xczu7ev-ffvc1156-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  3.574 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max   | min | max |   Type   |
+    +---------+---------+----------+----------+-----+-----+----------+
+    |      227|      559|  1.135 us|  2.795 us|  216|  548|  dataflow|
+    +---------+---------+----------+----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        +-----------------------------------------------------+--------------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |                                                     |                                                  |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+        |                       Instance                      |                      Module                      |   min   |   max   |    min    |    max    | min | max |   Type  |
+        +-----------------------------------------------------+--------------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |compute_conv_stream96_U0                             |compute_conv_stream96                             |      215|      547|   1.075 us|   2.735 us|  215|  547|     none|
+        |conv_layer_thread50_Loop_VITIS_LOOP_156_1_proc95_U0  |conv_layer_thread50_Loop_VITIS_LOOP_156_1_proc95  |       11|       11|  55.000 ns|  55.000 ns|   11|   11|     none|
+        +-----------------------------------------------------+--------------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      42|    -|
+|FIFO             |        -|     -|     891|     603|    -|
+|Instance         |        0|    18|    2780|    5016|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       -|      90|    -|
+|Register         |        -|     -|      10|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    18|    3681|    5751|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |      624|  1728|  460800|  230400|   96|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     1|      ~0|       2|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------------------------------+--------------------------------------------------+---------+----+------+------+-----+
+    |                       Instance                      |                      Module                      | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +-----------------------------------------------------+--------------------------------------------------+---------+----+------+------+-----+
+    |compute_conv_stream96_U0                             |compute_conv_stream96                             |        0|  18|  2689|  4867|    0|
+    |conv_layer_thread50_Loop_VITIS_LOOP_156_1_proc95_U0  |conv_layer_thread50_Loop_VITIS_LOOP_156_1_proc95  |        0|   0|    91|   149|    0|
+    +-----------------------------------------------------+--------------------------------------------------+---------+----+------+------+-----+
+    |Total                                                |                                                  |        0|  18|  2780|  5016|    0|
+    +-----------------------------------------------------+--------------------------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +----------------+---------+----+----+-----+------+-----+---------+
+    |      Name      | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +----------------+---------+----+----+-----+------+-----+---------+
+    |kernel_V_0_0_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_0_1_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_0_2_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_1_0_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_1_1_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_1_2_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_2_0_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_2_1_U  |        0|  99|   0|    -|     2|    8|       16|
+    |kernel_V_2_2_U  |        0|  99|   0|    -|     2|    8|       16|
+    +----------------+---------+----+----+-----+------+-----+---------+
+    |Total           |        0| 891|   0|    0|    18|   72|      144|
+    +----------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                          Variable Name                          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |ap_channel_done_kernel_V_0_0                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_0_1                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_0_2                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_1_0                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_1_1                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_1_2                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_2_0                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_2_1                                     |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_kernel_V_2_2                                     |       and|   0|  0|   2|           1|           1|
+    |ap_idle                                                          |       and|   0|  0|   2|           1|           1|
+    |compute_conv_stream96_U0_ap_start                                |       and|   0|  0|   2|           1|           1|
+    |conv_layer_thread50_Loop_VITIS_LOOP_156_1_proc95_U0_ap_continue  |       and|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_0_0                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_0_1                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_0_2                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_1_0                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_1_1                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_1_2                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_2_0                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_2_1                               |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_kernel_V_2_2                               |        or|   0|  0|   2|           1|           1|
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                            |          |   0|  0|  42|          21|          21|
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------------+----+-----------+-----+-----------+
+    |                  Name                  | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_channel_write_kernel_V_0_0  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_0_1  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_0_2  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_1_0  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_1_1  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_1_2  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_2_0  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_2_1  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_kernel_V_2_2  |   9|          2|    1|          2|
+    |real_start                              |   9|          2|    1|          2|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |Total                                   |  90|         20|   10|         20|
+    +----------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------------+---+----+-----+-----------+
+    |                  Name                  | FF| LUT| Bits| Const Bits|
+    +----------------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_channel_write_kernel_V_0_0  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_0_1  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_0_2  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_1_0  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_1_1  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_1_2  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_2_0  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_2_1  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_kernel_V_2_2  |  1|   0|    1|          0|
+    |start_once_reg                          |  1|   0|    1|          0|
+    +----------------------------------------+---+----+-----+-----------+
+    |Total                                   | 10|   0|   10|          0|
+    +----------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+------------+---------------------+--------------+
+|       RTL Ports       | Dir | Bits|  Protocol  |    Source Object    |    C Type    |
++-----------------------+-----+-----+------------+---------------------+--------------+
+|ap_start               |   in|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|start_full_n           |   in|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|start_out              |  out|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|start_write            |  out|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|ap_clk                 |   in|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|ap_rst                 |   in|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|ap_done                |  out|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|ap_ready               |  out|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|ap_idle                |  out|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|ap_continue            |   in|    1|  ap_ctrl_hs|  conv_layer_thread50|  return value|
+|out_stream1_din        |  out|   32|     ap_fifo|          out_stream1|       pointer|
+|out_stream1_full_n     |   in|    1|     ap_fifo|          out_stream1|       pointer|
+|out_stream1_write      |  out|    1|     ap_fifo|          out_stream1|       pointer|
+|input_stream_dout      |   in|   16|     ap_fifo|         input_stream|       pointer|
+|input_stream_empty_n   |   in|    1|     ap_fifo|         input_stream|       pointer|
+|input_stream_read      |  out|    1|     ap_fifo|         input_stream|       pointer|
+|kernel_stream_dout     |   in|    8|     ap_fifo|        kernel_stream|       pointer|
+|kernel_stream_empty_n  |   in|    1|     ap_fifo|        kernel_stream|       pointer|
+|kernel_stream_read     |  out|    1|     ap_fifo|        kernel_stream|       pointer|
++-----------------------+-----+-----+------------+---------------------+--------------+
+

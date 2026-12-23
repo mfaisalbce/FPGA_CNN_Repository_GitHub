@@ -1,0 +1,237 @@
+
+
+================================================================
+== Vitis HLS Report for 'run'
+================================================================
+* Date:           Tue Dec 22 13:31:43 2026
+
+* Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
+* Project:        lenet_zed
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.177 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+----------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline |
+    |   min   |   max   |    min    |    max    |  min |  max |   Type   |
+    +---------+---------+-----------+-----------+------+------+----------+
+    |     7784|     7784|  77.840 us|  77.840 us|  7784|  7784|  dataflow|
+    +---------+---------+-----------+-----------+------+------+----------+
+
+    + Detail: 
+        * Instance: 
+        +--------------+-----------+---------+---------+-----------+-----------+------+------+---------+
+        |              |           |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline|
+        |   Instance   |   Module  |   min   |   max   |    min    |    max    |  min |  max |   Type  |
+        +--------------+-----------+---------+---------+-----------+-----------+------+------+---------+
+        |engine81_U0   |engine81   |     7783|     7783|  77.830 us|  77.830 us|  7783|  7783|     none|
+        |engine82_U0   |engine82   |     7783|     7783|  77.830 us|  77.830 us|  7783|  7783|     none|
+        |loader_U0     |loader     |     1732|     1732|  17.320 us|  17.320 us|  1732|  1732|     none|
+        |collector_U0  |collector  |     2355|     2355|  23.550 us|  23.550 us|  2355|  2355|     none|
+        |wbcast_U0     |wbcast     |      155|      155|   1.550 us|   1.550 us|   155|   155|     none|
+        +--------------+-----------+---------+---------+-----------+-----------+------+------+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     14|    -|
+|FIFO             |        -|    -|    1188|   1058|    -|
+|Instance         |        2|   51|    9471|  17372|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|     18|    -|
+|Register         |        -|    -|       2|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        2|   51|   10661|  18462|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       ~0|   23|      10|     34|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------+-----------+---------+----+------+------+-----+
+    |   Instance   |   Module  | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +--------------+-----------+---------+----+------+------+-----+
+    |collector_U0  |collector  |        0|   0|    71|   320|    0|
+    |engine81_U0   |engine81   |        1|  25|  4612|  8202|    0|
+    |engine82_U0   |engine82   |        1|  25|  4611|  8193|    0|
+    |loader_U0     |loader     |        0|   0|    74|   447|    0|
+    |wbcast_U0     |wbcast     |        0|   1|   103|   210|    0|
+    +--------------+-----------+---------+----+------+------+-----+
+    |Total         |           |        2|  51|  9471| 17372|    0|
+    +--------------+-----------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +------------------+---------+----+----+-----+------+-----+---------+
+    |       Name       | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +------------------+---------+----+----+-----+------+-----+---------+
+    |in_s_0_V_v_0_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_0_V_v_1_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_0_V_v_2_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_0_V_v_3_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_1_V_v_0_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_1_V_v_1_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_1_V_v_2_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |in_s_1_V_v_3_V_U  |        0|  99|   0|    -|    32|    9|      288|
+    |out_s_0_V_V_U     |        0|  99|   0|    -|    32|   20|      640|
+    |out_s_1_V_V_U     |        0|  99|   0|    -|    32|   20|      640|
+    |w_s_0_V_V_U       |        0|  99|   0|    -|    50|   12|      600|
+    |w_s_1_V_V_U       |        0|  99|   0|    -|    50|   12|      600|
+    +------------------+---------+----+----+-----+------+-----+---------+
+    |Total             |        0|1188|   0|    0|   420|  136|     4784|
+    +------------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +----------------------------+----------+----+---+----+------------+------------+
+    |        Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------+----------+----+---+----+------------+------------+
+    |ap_idle                     |       and|   0|  0|   2|           1|           1|
+    |ap_sync_ready               |       and|   0|  0|   2|           1|           1|
+    |loader_U0_ap_start          |       and|   0|  0|   2|           1|           1|
+    |loader_U0_start_full_n      |       and|   0|  0|   2|           1|           1|
+    |wbcast_U0_ap_start          |       and|   0|  0|   2|           1|           1|
+    |ap_sync_loader_U0_ap_ready  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_wbcast_U0_ap_ready  |        or|   0|  0|   2|           1|           1|
+    +----------------------------+----------+----+---+----+------------+------------+
+    |Total                       |          |   0|  0|  14|           7|           7|
+    +----------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------+----+-----------+-----+-----------+
+    |              Name              | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_loader_U0_ap_ready  |   9|          2|    1|          2|
+    |ap_sync_reg_wbcast_U0_ap_ready  |   9|          2|    1|          2|
+    +--------------------------------+----+-----------+-----+-----------+
+    |Total                           |  18|          4|    2|          4|
+    +--------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------+---+----+-----+-----------+
+    |              Name              | FF| LUT| Bits| Const Bits|
+    +--------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_loader_U0_ap_ready  |  1|   0|    1|          0|
+    |ap_sync_reg_wbcast_U0_ap_ready  |  1|   0|    1|          0|
+    +--------------------------------+---+----+-----+-----------+
+    |Total                           |  2|   0|    2|          0|
+    +--------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++----------------+-----+-----+------------+--------------+--------------+
+|    RTL Ports   | Dir | Bits|  Protocol  | Source Object|    C Type    |
++----------------+-----+-----+------------+--------------+--------------+
+|in_0_address0   |  out|    8|   ap_memory|          in_0|         array|
+|in_0_ce0        |  out|    1|   ap_memory|          in_0|         array|
+|in_0_d0         |  out|    9|   ap_memory|          in_0|         array|
+|in_0_q0         |   in|    9|   ap_memory|          in_0|         array|
+|in_0_we0        |  out|    1|   ap_memory|          in_0|         array|
+|in_0_address1   |  out|    8|   ap_memory|          in_0|         array|
+|in_0_ce1        |  out|    1|   ap_memory|          in_0|         array|
+|in_0_d1         |  out|    9|   ap_memory|          in_0|         array|
+|in_0_q1         |   in|    9|   ap_memory|          in_0|         array|
+|in_0_we1        |  out|    1|   ap_memory|          in_0|         array|
+|in1_0_address0  |  out|    8|   ap_memory|         in1_0|         array|
+|in1_0_ce0       |  out|    1|   ap_memory|         in1_0|         array|
+|in1_0_d0        |  out|    9|   ap_memory|         in1_0|         array|
+|in1_0_q0        |   in|    9|   ap_memory|         in1_0|         array|
+|in1_0_we0       |  out|    1|   ap_memory|         in1_0|         array|
+|in1_0_address1  |  out|    8|   ap_memory|         in1_0|         array|
+|in1_0_ce1       |  out|    1|   ap_memory|         in1_0|         array|
+|in1_0_d1        |  out|    9|   ap_memory|         in1_0|         array|
+|in1_0_q1        |   in|    9|   ap_memory|         in1_0|         array|
+|in1_0_we1       |  out|    1|   ap_memory|         in1_0|         array|
+|in2_0_address0  |  out|    8|   ap_memory|         in2_0|         array|
+|in2_0_ce0       |  out|    1|   ap_memory|         in2_0|         array|
+|in2_0_d0        |  out|    9|   ap_memory|         in2_0|         array|
+|in2_0_q0        |   in|    9|   ap_memory|         in2_0|         array|
+|in2_0_we0       |  out|    1|   ap_memory|         in2_0|         array|
+|in2_0_address1  |  out|    8|   ap_memory|         in2_0|         array|
+|in2_0_ce1       |  out|    1|   ap_memory|         in2_0|         array|
+|in2_0_d1        |  out|    9|   ap_memory|         in2_0|         array|
+|in2_0_q1        |   in|    9|   ap_memory|         in2_0|         array|
+|in2_0_we1       |  out|    1|   ap_memory|         in2_0|         array|
+|in3_0_address0  |  out|    8|   ap_memory|         in3_0|         array|
+|in3_0_ce0       |  out|    1|   ap_memory|         in3_0|         array|
+|in3_0_d0        |  out|    9|   ap_memory|         in3_0|         array|
+|in3_0_q0        |   in|    9|   ap_memory|         in3_0|         array|
+|in3_0_we0       |  out|    1|   ap_memory|         in3_0|         array|
+|in3_0_address1  |  out|    8|   ap_memory|         in3_0|         array|
+|in3_0_ce1       |  out|    1|   ap_memory|         in3_0|         array|
+|in3_0_d1        |  out|    9|   ap_memory|         in3_0|         array|
+|in3_0_q1        |   in|    9|   ap_memory|         in3_0|         array|
+|in3_0_we1       |  out|    1|   ap_memory|         in3_0|         array|
+|out_r_address0  |  out|   12|   ap_memory|         out_r|         array|
+|out_r_ce0       |  out|    1|   ap_memory|         out_r|         array|
+|out_r_d0        |  out|   20|   ap_memory|         out_r|         array|
+|out_r_q0        |   in|   20|   ap_memory|         out_r|         array|
+|out_r_we0       |  out|    1|   ap_memory|         out_r|         array|
+|out_r_address1  |  out|   12|   ap_memory|         out_r|         array|
+|out_r_ce1       |  out|    1|   ap_memory|         out_r|         array|
+|out_r_d1        |  out|   20|   ap_memory|         out_r|         array|
+|out_r_q1        |   in|   20|   ap_memory|         out_r|         array|
+|out_r_we1       |  out|    1|   ap_memory|         out_r|         array|
+|out4_address0   |  out|   12|   ap_memory|          out4|         array|
+|out4_ce0        |  out|    1|   ap_memory|          out4|         array|
+|out4_d0         |  out|   20|   ap_memory|          out4|         array|
+|out4_q0         |   in|   20|   ap_memory|          out4|         array|
+|out4_we0        |  out|    1|   ap_memory|          out4|         array|
+|out4_address1   |  out|   12|   ap_memory|          out4|         array|
+|out4_ce1        |  out|    1|   ap_memory|          out4|         array|
+|out4_d1         |  out|   20|   ap_memory|          out4|         array|
+|out4_q1         |   in|   20|   ap_memory|          out4|         array|
+|out4_we1        |  out|    1|   ap_memory|          out4|         array|
+|w1_V_address0   |  out|    8|   ap_memory|          w1_V|         array|
+|w1_V_ce0        |  out|    1|   ap_memory|          w1_V|         array|
+|w1_V_d0         |  out|   12|   ap_memory|          w1_V|         array|
+|w1_V_q0         |   in|   12|   ap_memory|          w1_V|         array|
+|w1_V_we0        |  out|    1|   ap_memory|          w1_V|         array|
+|w1_V_address1   |  out|    8|   ap_memory|          w1_V|         array|
+|w1_V_ce1        |  out|    1|   ap_memory|          w1_V|         array|
+|w1_V_d1         |  out|   12|   ap_memory|          w1_V|         array|
+|w1_V_q1         |   in|   12|   ap_memory|          w1_V|         array|
+|w1_V_we1        |  out|    1|   ap_memory|          w1_V|         array|
+|ap_clk          |   in|    1|  ap_ctrl_hs|           run|  return value|
+|ap_rst          |   in|    1|  ap_ctrl_hs|           run|  return value|
+|ap_start        |   in|    1|  ap_ctrl_hs|           run|  return value|
+|ap_done         |  out|    1|  ap_ctrl_hs|           run|  return value|
+|ap_ready        |  out|    1|  ap_ctrl_hs|           run|  return value|
+|ap_idle         |  out|    1|  ap_ctrl_hs|           run|  return value|
+|ap_continue     |   in|    1|  ap_ctrl_hs|           run|  return value|
++----------------+-----+-----+------------+--------------+--------------+
+

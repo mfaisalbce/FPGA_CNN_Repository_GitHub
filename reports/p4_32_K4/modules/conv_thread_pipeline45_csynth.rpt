@@ -1,0 +1,148 @@
+
+
+================================================================
+== Vitis HLS Report for 'conv_thread_pipeline45'
+================================================================
+* Date:           Tue Dec 22 01:06:24 2026
+
+* Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
+* Project:        p4_32_K4
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: zynquplus
+* Target device:  xczu7ev-ffvc1156-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  3.574 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+------+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval  | Pipeline |
+    |   min   |   max   |    min   |    max   | min |  max |   Type   |
+    +---------+---------+----------+----------+-----+------+----------+
+    |      391|     1055|  1.955 us|  5.275 us|  380|  1044|  dataflow|
+    +---------+---------+----------+----------+-----+------+----------+
+
+    + Detail: 
+        * Instance: 
+        +------------------------+---------------------+---------+---------+----------+----------+-----+------+----------+
+        |                        |                     |  Latency (cycles) |  Latency (absolute) |  Interval  | Pipeline |
+        |        Instance        |        Module       |   min   |   max   |    min   |    max   | min |  max |   Type   |
+        +------------------------+---------------------+---------+---------+----------+----------+-----+------+----------+
+        |conv_layer_thread52_U0  |conv_layer_thread52  |      391|     1055|  1.955 us|  5.275 us|  380|  1044|  dataflow|
+        |write_back_thread53_U0  |write_back_thread53  |      258|      258|  1.290 us|  1.290 us|  258|   258|      none|
+        +------------------------+---------------------+---------+---------+----------+----------+-----+------+----------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       2|    -|
+|FIFO             |        2|     -|     161|      56|    -|
+|Instance         |        0|    18|    3721|    5939|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       -|       -|    -|
+|Register         |        -|     -|       -|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        2|    18|    3882|    5997|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |      624|  1728|  460800|  230400|   96|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |       ~0|     1|      ~0|       2|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +------------------------+---------------------+---------+----+------+------+-----+
+    |        Instance        |        Module       | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +------------------------+---------------------+---------+----+------+------+-----+
+    |conv_layer_thread52_U0  |conv_layer_thread52  |        0|  18|  3683|  5754|    0|
+    |write_back_thread53_U0  |write_back_thread53  |        0|   0|    38|   185|    0|
+    +------------------------+---------------------+---------+----+------+------+-----+
+    |Total                   |                     |        0|  18|  3721|  5939|    0|
+    +------------------------+---------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +--------------+---------+-----+----+-----+------+-----+---------+
+    |     Name     | BRAM_18K|  FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +--------------+---------+-----+----+-----+------+-----+---------+
+    |out_stream_U  |        2|  161|   0|    -|   512|   32|    16384|
+    +--------------+---------+-----+----+-----+------+-----+---------+
+    |Total         |        2|  161|   0|    0|   512|   32|    16384|
+    +--------------+---------+-----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +--------------+----------+----+---+----+------------+------------+
+    | Variable Name| Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------+----------+----+---+----+------------+------------+
+    |ap_idle       |       and|   0|  0|   2|           1|           1|
+    +--------------+----------+----+---+----+------------+------------+
+    |Total         |          |   0|  0|   2|           1|           1|
+    +--------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    N/A
+
+    * Register: 
+    N/A
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------+-----+-----+------------+------------------------+--------------+
+|        RTL Ports       | Dir | Bits|  Protocol  |      Source Object     |    C Type    |
++------------------------+-----+-----+------------+------------------------+--------------+
+|in_stream3_dout         |   in|   16|     ap_fifo|              in_stream3|       pointer|
+|in_stream3_empty_n      |   in|    1|     ap_fifo|              in_stream3|       pointer|
+|in_stream3_read         |  out|    1|     ap_fifo|              in_stream3|       pointer|
+|kernel_stream6_dout     |   in|    8|     ap_fifo|          kernel_stream6|       pointer|
+|kernel_stream6_empty_n  |   in|    1|     ap_fifo|          kernel_stream6|       pointer|
+|kernel_stream6_read     |  out|    1|     ap_fifo|          kernel_stream6|       pointer|
+|out_shard9_address0     |  out|    8|   ap_memory|              out_shard9|         array|
+|out_shard9_ce0          |  out|    1|   ap_memory|              out_shard9|         array|
+|out_shard9_d0           |  out|   32|   ap_memory|              out_shard9|         array|
+|out_shard9_q0           |   in|   32|   ap_memory|              out_shard9|         array|
+|out_shard9_we0          |  out|    1|   ap_memory|              out_shard9|         array|
+|out_shard9_address1     |  out|    8|   ap_memory|              out_shard9|         array|
+|out_shard9_ce1          |  out|    1|   ap_memory|              out_shard9|         array|
+|out_shard9_d1           |  out|   32|   ap_memory|              out_shard9|         array|
+|out_shard9_q1           |   in|   32|   ap_memory|              out_shard9|         array|
+|out_shard9_we1          |  out|    1|   ap_memory|              out_shard9|         array|
+|ap_clk                  |   in|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|ap_rst                  |   in|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|ap_start                |   in|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|out_shard9_full_n       |   in|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|out_shard9_write        |  out|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|ap_done                 |  out|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|ap_ready                |  out|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|ap_idle                 |  out|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
+|ap_continue             |   in|    1|  ap_ctrl_hs|  conv_thread_pipeline45|  return value|
++------------------------+-----+-----+------------+------------------------+--------------+
+

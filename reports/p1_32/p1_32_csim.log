@@ -1,0 +1,8 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../hls/conv1ch/conv1ch_tb.cpp in debug mode
+   Compiling ../../../../../hls/conv1ch/conv1ch.cpp in debug mode
+   Generating csim.exe
+PHASE 1 K=1 P=4: 12288/12288 output pixels match the integer reference (PASS)
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

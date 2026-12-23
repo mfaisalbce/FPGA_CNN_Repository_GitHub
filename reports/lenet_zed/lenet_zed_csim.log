@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../zedboard/zed_top_tb.cpp in debug mode
+   Compiling ../../../../../hls/lenet/lenet.cpp in debug mode
+   Compiling ../../../../../zedboard/zed_top.cpp in debug mode
+   Generating csim.exe
+lenet_zed: 100/100 correct
+The maximum depth reached by any of the 1200 hls::stream() instances in the design is 6048
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

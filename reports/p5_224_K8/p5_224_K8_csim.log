@@ -1,0 +1,9 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../hls/conv1ch/conv1ch_tb.cpp in debug mode
+   Compiling ../../../../../hls/conv1ch/conv1ch.cpp in debug mode
+   Generating csim.exe
+PHASE 5 K=8 P=8: 602112/602112 output pixels match the integer reference (PASS)
+The maximum depth reached by any of the 288 hls::stream() instances in the design is 6272
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

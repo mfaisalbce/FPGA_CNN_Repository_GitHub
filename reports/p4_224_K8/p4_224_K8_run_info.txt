@@ -1,0 +1,6 @@
+job p4_224_K8
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DNUM_THREADS=8
+steps csim csynth
+runtime 1330 s

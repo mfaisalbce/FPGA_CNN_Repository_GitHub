@@ -1,0 +1,6 @@
+job lenet_z7020
+part xc7z020clg484-1
+period 10 ns
+defines -DC1_K=2 -DC1_M=1 -DC3_K=2 -DC3_M=1 -DFC_U=4
+steps csim csynth cosim impl
+runtime 4061 s

@@ -1,0 +1,12 @@
+18 10 shift4: fixed-point accuracy: 9915/10000 = 99.15%
+16 8 shift4: fixed-point accuracy: 4771/10000 = 47.71%
+16 10 shift4: fixed-point accuracy: 9745/10000 = 97.45%
+14 8 shift4: fixed-point accuracy: 4592/10000 = 45.92%
+20 12 shift4: fixed-point accuracy: 9915/10000 = 99.15%
+24 12 shift4: fixed-point accuracy: 9915/10000 = 99.15%
+24 16 shift4: fixed-point accuracy: 9915/10000 = 99.15%
+20 12 shift0: fixed-point accuracy: 4345/10000 = 43.45%
+24 16 shift0: fixed-point accuracy: 9917/10000 = 99.17%
+32 20 shift4: fixed-point accuracy: 9915/10000 = 99.15%
+32 20 shift0: fixed-point accuracy: 9917/10000 = 99.17%
+24 12 shift0: fixed-point accuracy: 4351/10000 = 43.51%

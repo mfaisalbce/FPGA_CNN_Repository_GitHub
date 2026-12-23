@@ -1,0 +1,7 @@
+Fixed-point accuracy of hls/lenet (revised LeNet-5 C model), all 10,000 MNIST test images.
+Float reference (PyTorch, bias-free): 99.26%
+ZU7EV config (C1_K=4 C1_M=2 C3_K=2 C3_M=4 FC_U=16):
+  4-bit input (IN_SHIFT=4): acc<16,10> 97.45% | acc<18,10> 99.15% | acc<20,12> 99.15%
+  8-bit input (IN_SHIFT=0): acc<20,12> 43.45% (overflow) | acc<22,14> 99.17% | acc<24,14> 99.17% | acc<24,16> 99.17% | acc<32,20> 99.17%
+ZedBoard config (C1_K=2 C1_M=1 C3_K=2 C3_M=1 FC_U=4), acc<20,12>, 4-bit input: 99.15%
+Earlier sweep on the submitted LeNet code with the same weights: see ../../M1_retrain/accsweep.txt (identical values).

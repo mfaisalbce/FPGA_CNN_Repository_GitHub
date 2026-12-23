@@ -1,0 +1,17 @@
+ZedBoard run: step by step
+The prebuilt bitstream and program in 'prebuilt/' can be used as they are. To build them yourself, see "Reproducing the results, 4. ZedBoard" in the top-level README.
+What you need
+ZedBoard with its 12 V power adapter
+2 micro-USB cables
+Vitis 2020.2 with the Digilent cable drivers installed
+For the power reading: a multimeter that can read DC millivolts
+1. Set up the board (power OFF)
+Boot mode = JTAG. Set the five boot jumpers JP7, JP8, JP9, JP10, JP11 all to GND.
+Plug one USB cable into PROG (J17) and the other into UART (J14), both to the PC.
+Plug in the 12 V adapter and switch the board on with SW8. The green POWER LED lights up.
+2. Open the serial terminal
+Open a terminal on the USB-UART port, with:
+115200 baud
+8 data bits, no parity, 1 stop bit
+no flow control
+3. Program the FPGA and run

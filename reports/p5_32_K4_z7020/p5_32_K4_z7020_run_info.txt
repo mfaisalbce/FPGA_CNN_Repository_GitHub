@@ -1,0 +1,6 @@
+job p5_32_K4_z7020
+part xc7z020clg484-1
+period 10 ns
+defines -DPHASE=5 -DNUM_THREADS=4 -DIMG_SIZE=32 -DPIXELS_PER_CYCLE=4 -DACC_W=32 -DACC_I=16
+steps csim csynth impl
+runtime 636 s

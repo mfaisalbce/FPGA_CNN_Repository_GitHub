@@ -1,0 +1,374 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date             : Tue Dec 22 06:49:25 2026
+| Host             : build-host running 64-bit major release  (build 9200)
+| Command          : report_power -file results/p5_32_K8/impl/power.txt
+| Design           : top_function
+| Device           : xczu7ev-ffvc1156-2-e
+| Design State     : routed
+| Grade            : extended
+| Process          : typical
+| Characterization : Production
+-----------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (W)  | 0.955        |
+| Design Power Budget (W)  | Unspecified* |
+| Power Budget Margin (W)  | NA           |
+| Dynamic (W)              | 0.361        |
+| Device Static (W)        | 0.594        |
+| Effective TJA (C/W)      | 1.0          |
+| Max Ambient (C)          | 99.1         |
+| Junction Temperature (C) | 25.9         |
+| Confidence Level         | Medium       |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.063 |        3 |       --- |             --- |
+| CLB Logic                |     0.088 |    21779 |       --- |             --- |
+|   LUT as Logic           |     0.051 |     7224 |    230400 |            3.14 |
+|   LUT as Distributed RAM |     0.033 |     3072 |    101760 |            3.02 |
+|   CARRY8                 |     0.003 |      240 |     28800 |            0.83 |
+|   Register               |     0.002 |     6404 |    460800 |            1.39 |
+|   LUT as Shift Register  |    <0.001 |       64 |    101760 |            0.06 |
+|   Others                 |     0.000 |      450 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |        3 |    230400 |           <0.01 |
+| Signals                  |     0.098 |    23065 |       --- |             --- |
+| Block RAM                |     0.059 |        8 |       312 |            2.56 |
+| DSPs                     |     0.053 |      144 |      1728 |            8.33 |
+| Static Power             |     0.594 |          |           |                 |
+| Total                    |     0.955 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source          | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint          |       0.850 |     0.556 |       0.419 |      0.137 |       NA    | Unspecified | NA         |
+| Vccint_io       |       0.850 |     0.070 |       0.000 |      0.070 |       NA    | Unspecified | NA         |
+| Vccbram         |       0.850 |     0.008 |       0.006 |      0.002 |       NA    | Unspecified | NA         |
+| Vccaux          |       1.800 |     0.148 |       0.000 |      0.148 |       NA    | Unspecified | NA         |
+| Vccaux_io       |       1.800 |     0.055 |       0.000 |      0.055 |       NA    | Unspecified | NA         |
+| Vcco33          |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco25          |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18          |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15          |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135         |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12          |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco10          |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc          |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| VCC_PSINTFP     |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSINTLP     |       0.850 |     0.005 |       0.000 |      0.005 |       NA    | Unspecified | NA         |
+| VPS_MGTRAVCC    |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSINTFP_DDR |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSPLL       |       1.200 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VPS_MGTRAVTT    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSDDR_504  |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSAUX       |       1.800 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VCC_PSBATT      |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSDDR_PLL   |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO0_500  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO1_501  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO2_502  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCCO_PSIO3_503  |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSADC       |       1.800 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VCCINT_VCU      |       0.900 |     0.025 |       0.000 |      0.025 |       NA    | Unspecified | NA         |
+| MGTAVcc         |       0.900 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTAVtt         |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTVccaux       |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                        | Action                                                                                                     |
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                               |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks         |                                                                                                            |
+| I/O nodes activity          | High       | User specified more than 95% of inputs         |                                                                                                            |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                   |                                                                                                            |
+|                             |            |                                                |                                                                                                            |
+| Overall confidence level    | Medium     |                                                |                                                                                                            |
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 1.0                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 1.5                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++--------+--------+-----------------+
+| Clock  | Domain | Constraint (ns) |
++--------+--------+-----------------+
+| ap_clk | ap_clk |             5.0 |
++--------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++-------------------------------------------------------+-----------+
+| Name                                                  | Power (W) |
++-------------------------------------------------------+-----------+
+| top_function                                          |     0.361 |
+|   engine35_U0                                         |     0.036 |
+|     lb_V_2_2_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     lb_V_2_3_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     lb_V_3_3_U                                        |     0.002 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.002 |
+|     mul_25ns_24s_48_1_1_U31                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U32                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U33                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U34                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U35                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U36                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U37                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U38                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U39                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine36_U0                                         |     0.034 |
+|     lb_V_3_3_U                                        |     0.002 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.002 |
+|     mul_25ns_24s_48_1_1_U56                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U57                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U58                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U59                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U60                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U61                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U62                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U63                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U64                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine37_U0                                         |     0.035 |
+|     lb_V_3_3_U                                        |     0.002 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.002 |
+|     mul_25ns_24s_48_1_1_U77                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U78                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U79                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U80                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U81                           |     0.002 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.002 |
+|     mul_25ns_24s_48_1_1_U82                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U83                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U84                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U85                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine38_U0                                         |     0.033 |
+|     lb_V_3_3_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     mul_25ns_24s_48_1_1_U100                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U101                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U102                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U103                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U104                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U105                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U106                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U98                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U99                           |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine39_U0                                         |     0.033 |
+|     lb_V_3_3_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     mul_25ns_24s_48_1_1_U119                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U120                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U121                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U122                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U123                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U124                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U125                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U126                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U127                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine40_U0                                         |     0.035 |
+|     lb_V_3_3_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     mul_25ns_24s_48_1_1_U140                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U141                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U142                          |     0.002 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.002 |
+|     mul_25ns_24s_48_1_1_U143                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U144                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U145                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U146                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U147                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U148                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine41_U0                                         |     0.033 |
+|     lb_V_3_3_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     mul_25ns_24s_48_1_1_U161                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U162                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U163                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U164                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U165                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U166                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U167                          |     0.002 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.002 |
+|     mul_25ns_24s_48_1_1_U168                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U169                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   engine42_U0                                         |     0.034 |
+|     lb_V_3_3_U                                        |     0.001 |
+|       top_function_engine35_lb_V_0_2_ram_U            |     0.001 |
+|     mul_25ns_24s_48_1_1_U182                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U183                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U184                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U185                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U186                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U187                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U188                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U189                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|     mul_25ns_24s_48_1_1_U190                          |     0.001 |
+|       top_function_mul_25ns_24s_48_1_1_Multiplier_0_U |     0.001 |
+|   feed_interleaved_U0                                 |     0.001 |
+|   in_streams_0_V_V_U                                  |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   in_streams_1_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.004 |
+|   in_streams_2_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.004 |
+|   in_streams_3_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.003 |
+|   in_streams_4_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.004 |
+|   in_streams_5_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.004 |
+|   in_streams_6_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.004 |
+|   in_streams_7_V_V_U                                  |     0.004 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.004 |
+|   out_streams_0_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_1_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_2_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_3_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_4_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_5_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_6_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
+|   out_streams_7_V_V_U                                 |     0.006 |
+|     U_top_function_fifo_w32_d512_A_ram                |     0.005 |
++-------------------------------------------------------+-----------+
+
+

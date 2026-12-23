@@ -1,0 +1,6 @@
+job p5_224_K4
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DPHASE=5 -DNUM_THREADS=4 -DIMG_SIZE=224
+steps csim csynth
+runtime 94 s

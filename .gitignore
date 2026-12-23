@@ -1,0 +1,10 @@
+# build outputs of the scripts
+build/
+results/
+.Xil/
+*.jou
+*.log
+!training/train.log
+!reports/**/*.log
+vivado*.str
+__pycache__/

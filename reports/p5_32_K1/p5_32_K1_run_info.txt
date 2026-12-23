@@ -1,0 +1,6 @@
+job p5_32_K1
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DPHASE=5 -DNUM_THREADS=1 -DIMG_SIZE=32 -DPIXELS_PER_CYCLE=4 -DACC_W=32 -DACC_I=16
+steps csim csynth
+runtime 95 s

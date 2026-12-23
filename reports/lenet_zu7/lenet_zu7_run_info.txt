@@ -1,0 +1,6 @@
+job lenet_zu7
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DC1_K=4 -DC1_M=2 -DC3_K=2 -DC3_M=4 -DFC_U=16
+steps csim csynth cosim impl
+runtime 8688 s

@@ -1,0 +1,6 @@
+job p4_32_K2
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DNUM_THREADS=2
+steps csim csynth
+runtime 504 s

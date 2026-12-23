@@ -1,0 +1,6 @@
+job lenet_acc24_16_s0
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DACC_W=24 -DACC_I=16 -DIN_SHIFT=0
+steps csynth
+runtime 867 s

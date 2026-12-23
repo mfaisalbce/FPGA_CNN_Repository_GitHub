@@ -1,0 +1,6 @@
+job lenet_acc18_10_s4
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DACC_W=18 -DACC_I=10 -DIN_SHIFT=4
+steps csynth
+runtime 433 s

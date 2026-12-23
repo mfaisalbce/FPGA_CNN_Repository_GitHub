@@ -1,0 +1,6 @@
+job lenet_acc22_14_s0
+part xczu7ev-ffvc1156-2-e
+period 5 ns
+defines -DACC_W=22 -DACC_I=14 -DIN_SHIFT=0
+steps csynth
+runtime 653 s

@@ -1,0 +1,9 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../hls/convmc/convmc_tb.cpp in debug mode
+   Compiling ../../../../../hls/convmc/convmc.cpp in debug mode
+   Generating csim.exe
+convmc 56x56, 64->64, K=14, M_PAR=4, P=8: 200704/200704 outputs exact (PASS)
+The maximum depth reached by any of the 42 hls::stream() instances in the design is 43008
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

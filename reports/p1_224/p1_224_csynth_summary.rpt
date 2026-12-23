@@ -1,0 +1,25 @@
+
+
+================================================================
+== Synthesis Summary Report of 'top_function'
+================================================================
++ General Information: 
+    * Date:           Mon Dec 21 17:27:01 2026
+    * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
+    * Project:        p1_224
+    * Solution:       sol (Vivado IP Flow Target)
+    * Product family: zynquplus
+    * Target device:  xczu7ev-ffvc1156-2-e
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +----------------+--------+-------+---------+-----------+----------+---------+-------+----------+------+---------+------------+------------+-----+
+    |     Modules    |  Issue |       | Latency |  Latency  | Iteration|         |  Trip |          |      |         |            |            |     |
+    |     & Loops    |  Type  | Slack | (cycles)|    (ns)   |  Latency | Interval| Count | Pipelined| BRAM |   DSP   |     FF     |     LUT    | URAM|
+    +----------------+--------+-------+---------+-----------+----------+---------+-------+----------+------+---------+------------+------------+-----+
+    |+ top_function  |  Timing|   0.15|   251035|  1.255e+06|         -|   251036|      -|        no|     -|  23 (1%)|  23462 (5%)|  18143 (7%)|    -|
+    | o ROW_COL      |      II|  -3.65|   251029|  1.255e+06|       155|        5|  50176|       yes|     -|        -|           -|           -|    -|
+    +----------------+--------+-------+---------+-----------+----------+---------+-------+----------+------+---------+------------+------------+-----+
+
